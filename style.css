@@ -1,0 +1,106 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #002, #12b6e5);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .weather-box {
+      background-color: rgba(255, 255, 255, 0.8);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 90%;
+      max-width: 400px;
+      margin-bottom: 30px;
+    }
+
+    .weather-box h2 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+    }
+
+    .weather-info {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    .calculator {
+      background: #fff;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      width: 320px;
+    }
+
+    .display {
+      width: 100%;
+      height: 60px;
+      border: none;
+      background: #e0e0e0;
+      border-radius: 10px;
+      text-align: right;
+      font-size: 1.8rem;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 0.5px solid black;
+      outline: none;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    button {
+      padding: 20px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 12px;
+      background: #e0e0e0;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    button:hover {
+      background: #d0d0d0;
+    }
+
+    .operator {
+      background-color: #f9a825;
+      color: white;
+    }
+
+    .operator:hover {
+      background-color: #f57f17;
+    }
+
+    .equal {
+      background-color: #4caf50;
+      color: white;
+      grid-column: span 2;
+    }
+
+    .equal:hover {
+      background-color: #388e3c;
+    }
+
+    @media (max-width: 400px) {
+      .calculator {
+        width: 100%;
+      }
+    }
+  
